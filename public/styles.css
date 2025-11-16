@@ -1,0 +1,141 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.1rem;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.search-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#categorySearch {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.schedule-section h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.talk-card, .break-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.talk-card:hover {
+    transform: translateY(-5px);
+}
+
+.talk-card h3 {
+    color: #007bff;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.talk-card p {
+    margin: 0.5rem 0;
+}
+
+.talk-card .speakers, .talk-card .category {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.talk-card .description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 15px;
+}
+
+.break-card {
+    background-color: #e9ecef;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.break-card h3 {
+    color: #495057;
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.break-card p {
+    margin: 5px 0 0;
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #333;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+}

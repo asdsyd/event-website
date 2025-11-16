@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk1",
+    "title": "Introduction to WebAssembly",
+    "speakers": ["Alice Johnson"],
+    "category": ["Web Development", "Performance"],
+    "duration": "1 hour",
+    "description": "A deep dive into WebAssembly, its benefits, and how it's changing web development."
+  },
+  {
+    "id": "talk2",
+    "title": "Modern CSS Techniques",
+    "speakers": ["Bob Williams", "Carol Davis"],
+    "category": ["Frontend", "CSS", "Design"],
+    "duration": "1 hour",
+    "description": "Explore the latest CSS features and best practices for building beautiful and responsive UIs."
+  },
+  {
+    "id": "talk3",
+    "title": "Node.js Microservices",
+    "speakers": ["David Brown"],
+    "category": ["Backend", "Node.js", "Microservices"],
+    "duration": "1 hour",
+    "description": "Learn how to build scalable and maintainable microservices using Node.js and related tools."
+  },
+  {
+    "id": "talk4",
+    "title": "State Management in React",
+    "speakers": ["Eve Miller"],
+    "category": ["Frontend", "React", "State Management"],
+    "duration": "1 hour",
+    "description": "A comprehensive guide to state management patterns in React, from Context API to Redux and Zustand."
+  },
+  {
+    "id": "talk5",
+    "title": "DevOps with Kubernetes",
+    "speakers": ["Frank White", "Grace Green"],
+    "category": ["DevOps", "Kubernetes", "Cloud"],
+    "duration": "1 hour",
+    "description": "Understand the fundamentals of Kubernetes and how to leverage it for efficient DevOps workflows."
+  },
+  {
+    "id": "talk6",
+    "title": "Data Visualization with D3.js",
+    "speakers": ["Henry Black"],
+    "category": ["Data Science", "Frontend", "D3.js"],
+    "duration": "1 hour",
+    "description": "Master the art of data visualization using D3.js to create interactive and insightful charts."
+  }
+]
